@@ -7,8 +7,7 @@ class Shape: # parent class
         self.y = y
 
 class Circle(Shape): # child classes
-    def __init__(self, x, y, radius):
-        super().__init__(x, y)
+    def __init__(self, radius):
         if radius <= 0: # value must be greater than 0
             raise ValueError("Radius must be greater than 0.")
         self.radius=radius
